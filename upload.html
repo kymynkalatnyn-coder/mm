@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>رفع ملف - أكاديمية</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <h1 class="logo"><a href="index.html">🎓 أكاديمية</a></h1>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل معنا</a>
+      <a href="profile.html">حسابي</a>
+      <a href="upload.html" class="btn-nav">رفع ملف</a>
+    </nav>
+  </div>
+</header>
+<main class="container page">
+
+<h2>رفع ملف جديد</h2>
+<form id="uploadForm" action="upload.php" method="post" enctype="multipart/form-data" class="upload-form">
+  <label class="file-input">اختر ملفًا<input type="file" name="file" required></label>
+  <label>عنوان الملف<input type="text" name="title"></label>
+  <label>وصف<textarea name="description" rows="3"></textarea></label>
+  <button type="submit" class="btn">رفع</button>
+</form>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <p>© 2025 أكاديمية — كل الحقوق محفوظة</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

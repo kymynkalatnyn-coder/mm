@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>الحساب الشخصي - أكاديمية</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <h1 class="logo"><a href="index.html">🎓 أكاديمية</a></h1>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل معنا</a>
+      <a href="profile.html">حسابي</a>
+      <a href="upload.html" class="btn-nav">رفع ملف</a>
+    </nav>
+  </div>
+</header>
+<main class="container page">
+
+<h2>حسابي</h2>
+<p>هذه صفحة الحساب الشخصي. هنا يمكنك إدارة ملفاتك المرفوعة.</p>
+<div class="card list-card">
+  <h3>ملفاتي</h3>
+  <?php include 'view.php'; ?>
+</div>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <p>© 2025 أكاديمية — كل الحقوق محفوظة</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
